@@ -6,7 +6,7 @@ import sys
 
 def validate_dataset(base_dir: str):
     print(f"🔍 Validasi dataset di: {base_dir}\n" + "="*50)
-    expected = {"train": 737, "test": 36}
+    expected = {"train": 200, "test": 100}
     actual_counts = {}
     corrupt_files = []
     
