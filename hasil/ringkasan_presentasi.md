@@ -11,11 +11,11 @@
 ## 📈 Hasil Evaluasi (Test Set)
 | Model | Accuracy | Recall (Macro) | F1-Score (Macro) |
 |:---|:---:|:---:|:---:|
-| MobileNetV2 | 0.7900 | 0.7900 | 0.7838 |
-| FOMO (Grid 12×12) | 0.7400 | 0.7400 | 0.7241 |
+| MobileNetV2 | 0.8200 | 0.8200 | 0.8182 |
+| FOMO (Grid 12×12) | 0.8300 | 0.8300 | 0.8279 |
 
 ## 💡 Kesimpulan
-MobileNetV2 klasifikasi global superior pada dataset kecil. FOMO spatial loss memerlukan data lebih banyak untuk konvergensi optimal.
+FOMO menunjukkan keunggulan representasi spasial untuk deteksi penyakit lokal (layu daun).
 
 ---
 *Artefak generated without pandas/seaborn (AppLocker safe).*
